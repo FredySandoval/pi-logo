@@ -35,7 +35,8 @@
   "pi": {
     "extensions": [
       "./src/index.ts"
-    ]
+    ],
+    "image": "https://i.imgur.com/yoootyZg.jpg"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
