@@ -1,6 +1,11 @@
 # pi-logo
 
+
+
 A `Pi` extension to show a new `Pi` logo every time you open `Pi.`
+
+<img width="960" height="530" alt="2026-05-10 19-00-42_trimmed" src="https://github.com/user-attachments/assets/2c868585-7edb-439a-bb18-7177e103a976" />
+
 
 
 ## Install
@@ -35,6 +40,9 @@ pi -e npm:pi-logo
 pi remove npm:pi-logo
 ```
 
+<img width="898" height="157" alt="image" src="https://github.com/user-attachments/assets/e86abc1e-444d-41bb-9cfc-65c258173db7" />
+
+--- 
 
 ```asm
 █▀█  pi-logo v1.0.0
